@@ -14,7 +14,7 @@ Wszystkie błędy zgłaszaj w zakładce Issues lub do mnie na dc: @shieldziak
 [#4 Pakowanie plików](https://github.com/Shieldowskyy/fnafpl/wiki/Jak-tworzy%C4%87-spolszczenia-do-gier-na-Unreal-Engine-4-5%3F/#4-pakowanie-plik%C3%B3w-package)
 
 # #1 Eksport stringów z plików gry :dvd:
-Aby móc edytować tekst w grze, należy wpierw wyeksportować go do formatu wspieranego przez narzędzia do edycji.\
+Aby móc edytować teksty z gry, należy wpierw wyeksportować go do formatu wspieranego przez narzędzia do edycji.\
 Gry na silniku **Unreal Engine** najczęściej używają formatu **.pak** lub **.ucas**. My potrzebujemy formatu **.locres** z którym możemy cokolwiek zrobić.
 
 > [!NOTE]
