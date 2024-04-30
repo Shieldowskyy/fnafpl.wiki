@@ -8,10 +8,10 @@ Wszystkie błędy zgłaszaj w zakładce Issues lub do mnie na dc: @shieldziak
 > W takim przypadku po prostu podmieniaj nazwy plików w komendach i podążaj dalej z poradnikiem.
 
 ## Spis treści:
-[#1 Eksport stringów z plików gry.](JAK-TWORZYC.md#1-eksport-string%C3%B3w-z-plik%C3%B3w-gry-dvd)\
-[#2 Konwersja plików do formatu .po](JAK-TWORZYC.md#2-konwertowanie-plik%C3%B3w-do-formatu-pot-outbox_tray)\
-[#3 Edycja plików](JAK-TWORZYC.md#3-edycja-plik%C3%B3w-writing_hand)\
-[#4 Pakowanie plików](JAK-TWORZYC.md#4-pakowanie-plik%C3%B3w-package)
+[#1 Eksport stringów z plików gry.](https://github.com/Shieldowskyy/fnafpl/wiki/Jak-tworzy%C4%87-spolszczenia-do-gier-na-Unreal-Engine-4-5%3F/_edit#1-eksport-string%C3%B3w-z-plik%C3%B3w-gry-dvd)\
+[#2 Konwersja plików do formatu .po](https://github.com/Shieldowskyy/fnafpl/wiki/Jak-tworzy%C4%87-spolszczenia-do-gier-na-Unreal-Engine-4-5%3F/_edit#2-konwertowanie-plik%C3%B3w-do-formatu-pot-outbox_tray)\
+[#3 Edycja plików](https://github.com/Shieldowskyy/fnafpl/wiki/Jak-tworzy%C4%87-spolszczenia-do-gier-na-Unreal-Engine-4-5%3F/_edit#3-edycja-plik%C3%B3w-writing_hand)\
+[#4 Pakowanie plików](https://github.com/Shieldowskyy/fnafpl/wiki/Jak-tworzy%C4%87-spolszczenia-do-gier-na-Unreal-Engine-4-5%3F/_edit#4-pakowanie-plik%C3%B3w-package)
 
 # #1 Eksport stringów z plików gry :dvd:
 Aby móc edytować tekst w grze, należy wpierw wyeksportować go do formatu wspieranego przez narzędzia do edycji.\
