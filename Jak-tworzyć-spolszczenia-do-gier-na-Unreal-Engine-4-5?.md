@@ -26,7 +26,7 @@ Oto jak go zdobyć:
 
 ![image](https://github.com/Shieldowskyy/spolszczenie-fnaf-sb/assets/32707076/27642dfb-7230-47c4-8d94-31c1f46945d1)
 
-2. Dodajemy klucz AES który odszyfruje pakiet z plikami gry. Najprościej znaleźć go na redditcie!
+2. Dodajemy klucz AES który odszyfruje pakiet z plikami gry (jeżeli są zaszyfrowane). Najprościej znaleźć go na redditcie!
 
 ![image](https://github.com/Shieldowskyy/spolszczenie-fnaf-sb/assets/32707076/d308401a-b7f7-4ee7-b533-f5421b0e58e1)
 
