@@ -102,12 +102,12 @@ Program powinien teraz utworzyć nam plik **DLC.locres.new** który jest orygina
 1. Wchodzimy do folderu FModela w którym bazowo exportowaliśmy nasz plik **.locres**!
 2. Ważne jest teraz aby podmienić plik DLC.locres w folderze **Localization** na końcu ścieżki, na ten który przed chwilą przekonwertowaliśmy.\
  Zachowaj jego oryginalną nazwę (usuwając .new z końcówki) i nie zmieniaj nic z folderami!
-3. Wyjdź do folderu Exports i obok folderu z nazwą gry, utwórz nowy folder o dowolnej nazwie
+3. Wyjdź do folderu **Exports** i obok folderu z nazwą gry, utwórz nowy folder o nazwie **Wynik**
 4. Wrzuć tam folder z nazwą gry
 
 ### 4.3 Pakowanie i testowanie :test_tube:
 1. W drugim oknie otwórz folder **Narzedzia** z repozytorium, i wejdź do folderu UnrealPak
-2. Przeciągnij folder o dowolnej nazwie, na plik **"_UnrealPak-With-Compression.bat"** w folderze narzędzia
+2. Przeciągnij folder **Wynik**, na plik **"_UnrealPak-With-Compression.bat"** w folderze **Narzędzia**
 3. Powinien na chwilę otworzyć się wiersz polecenia, a twoim oczom ukazać się gotowy plik obok folderu Export.
 4. Zmień nazwę pliku .pak tak żeby na końcu znajdowało się **_P.pak**
 5. Przenieś to do folderu: Content -> Paks  w plikach gry i odpal grę :D
